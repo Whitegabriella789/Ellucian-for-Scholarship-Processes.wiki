@@ -4,7 +4,7 @@
 
 This report gathers students who:
 
-  * Have an 89%, WUENR, WRGP, WCG, or WRG fund code with an OFFR amount greater than $0 for the term we are running the report for (202320 right now)
+  * Have an 89xx, WUENR, WRGP, WCG, or WRG fund code with an OFFR amount greater than $0 for the term we are running the report for (202320 right now)
   * Have one of the following Off-budget detail codes on TSAAREV for the term we are running the report:
     - C064
     - C911
