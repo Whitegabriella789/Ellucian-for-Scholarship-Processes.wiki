@@ -1,6 +1,6 @@
 # 1. Information
 
-> ## 1.1 Parameters
+> ## 1.1 PARAMETERS
 This report gathers students whose scholarships have an error when transferring Scholarship Universe information over to Banner.
 > ## 1.2 WHY THIS REPORT IS NEEDED
 This will help us catch students who have errors on their accounts so we can properly update the correct scholarship awards and their status on Banner.
@@ -43,7 +43,7 @@ Banner:
 <img width="302" alt="image" src="https://github.com/Whitegabriella789/Ellucian-for-Scholarships-Processes/assets/172323441/268d1155-89c7-43ac-b373-495bf0dad1cc">
 
 
-### 2.1.1 UNMET NEED STEPS
+### 2.1.1 UNMET NEED
 
 * Check that the student is not exceeding their budget nor over-awarded with waivers and need-based financial aid.
   * Students may not exceed their Cost of Attendance when the scholarship is added.  
