@@ -1,1 +1,1 @@
-Welcome to the Ellucian-for-Scholarships-Processes wiki!
+The following pages are instructions for a financial aid and scholarships counselor, detailing how to use the software platform Ellucian for scholarship purposes.
