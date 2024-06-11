@@ -1,6 +1,6 @@
 # 1. Information
 
-> ## 1.1 PARAMETERS
+> ## 1.1 Parameters
 This report gathers students whose scholarships have an error when transferring Scholarship Universe information over to Banner.
 > ## 1.2 WHY THIS REPORT IS NEEDED
 This will help us catch students who have errors on their accounts so we can properly update the correct scholarship awards and their status on Banner.
