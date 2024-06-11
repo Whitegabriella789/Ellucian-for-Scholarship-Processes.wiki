@@ -1,1 +1,1 @@
-The following pages are instructions for a financial aid and scholarships counselor, detailing how to use the software platform Ellucian for scholarship purposes.
+The following pages are instructions for a financial aid and scholarships counselor, detailing how to use the software platform Ellucian for scholarship purposes in accordance with a university's policies and procedures.
