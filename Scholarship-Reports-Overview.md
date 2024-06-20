@@ -1,4 +1,4 @@
-Scholarship Reports Prerequisites: Users should have a basic understanding of how to use and navigate Banner, Microsoft Excel, and ScholarshipUniverse.
+Scholarship Reports Prerequisites: Report users must be authorized employees who have permitted access to sensitive student account information, which may require signed agreements and/or other legal documentation. They also should have a basic understanding of how to use and navigate Banner, Microsoft Excel, and ScholarshipUniverse.
 
 | Code | Name | Purpose |
 --- | --- | ---
