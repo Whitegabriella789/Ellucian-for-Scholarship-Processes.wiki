@@ -1,3 +1,5 @@
+Scholarship Reports Prerequisites: Users should have a basic understanding of how to use and navigate Banner, Microsoft Excel, and ScholarshipUniverse.
+
 | Code | Name | Purpose |
 --- | --- | ---
 | SCHL 001 | Error Report | This report gathers students who have errors on their accounts so we can properly update the correct scholarship awards and their status on Banner. |
