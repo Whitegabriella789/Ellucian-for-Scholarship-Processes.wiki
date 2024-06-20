@@ -9,7 +9,7 @@
 7. [SCHL 011 | Clean‐Up Report](https://github.com/Whitegabriella789/Ellucian-for-Scholarship-Processes/wiki/SCHL-011-%7C-Clean%E2%80%90Up-Report)
 8. [SCHL 013 | GPA Report](https://github.com/Whitegabriella789/Ellucian-for-Scholarship-Processes/wiki/SCHL-013-%7C-GPA-Report)
 9. [SCHL 014 | No Enrollment Report](https://github.com/Whitegabriella789/Ellucian-for-Scholarship-Processes/wiki/SCHL-014-%7C--No-Enrollment-Report)
-10.
+10. [SCHL 015 | Earned Bachelor’s Degree Report](https://github.com/Whitegabriella789/Ellucian-for-Scholarship-Processes/wiki/SCHL-015-%7C-Earned-Bachelor’s-Degree-Report)
 11. 
 12. 
 
