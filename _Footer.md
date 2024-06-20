@@ -10,7 +10,7 @@
 8. [SCHL 013 | GPA Report](https://github.com/Whitegabriella789/Ellucian-for-Scholarship-Processes/wiki/SCHL-013-%7C-GPA-Report)
 9. [SCHL 014 | No Enrollment Report](https://github.com/Whitegabriella789/Ellucian-for-Scholarship-Processes/wiki/SCHL-014-%7C--No-Enrollment-Report)
 10. [SCHL 015 | Earned Bachelor’s Degree Report](https://github.com/Whitegabriella789/Ellucian-for-Scholarship-Processes/wiki/SCHL-015-%7C-Earned-Bachelor’s-Degree-Report)
-11. 
+11. [SCHL 016 | Ineligible Degree](https://github.com/Whitegabriella789/Ellucian-for-Scholarship-Processes/wiki/SCHL-016-%7C-Ineligible-Degree)
 12. 
 
 ## [Student Handouts and Instructions](https://github.com/Whitegabriella789/Ellucian-for-Scholarship-Processes/wiki/Student-Handouts-and-Instructions)
